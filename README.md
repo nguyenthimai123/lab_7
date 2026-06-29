@@ -1,1 +1,1 @@
-# lab_7
+# BÀI THỰC HÀNH KIỂM THỬ API VỚI POSTMAN (REQRES)
